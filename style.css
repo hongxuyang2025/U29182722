@@ -1,0 +1,76 @@
+/* ===== 页面基础样式 ===== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;   /* 深蓝背景 */
+  color: #e5e7eb;        /* 浅灰文字 */
+}
+
+/* ===== 顶部导航栏 ===== */
+.site-header {
+  text-align: center;
+  padding: 20px;
+  background: #1e293b;   /* 深蓝灰色背景 */
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav a {
+  margin: 0 10px;
+  color: #60a5fa;        /* 蓝色文字 */
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+
+nav a:hover {
+  color: #93c5fd;        /* hover 更亮的蓝色 */
+}
+
+/* ===== 卡片布局 ===== */
+.card {
+  background: #1f2937;   /* 卡片深灰 */
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 800px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* ===== 标题样式 ===== */
+h1, h2, h3 {
+  margin-top: 0;
+}
+
+h2 {
+  color: #60a5fa;
+  margin-bottom: 10px;
+}
+
+/* ===== 列表样式 ===== */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  background: #0b1220;
+  margin: 5px 0;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+/* ===== 页脚样式 ===== */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #9ca3af;        /* 灰色文字 */
+  font-size: 14px;
+}
